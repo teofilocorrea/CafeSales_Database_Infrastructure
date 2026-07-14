@@ -21,14 +21,14 @@ dataset sucio que se limpiará en las siguientes fases.
 ---
 
 ## 🗂️ Arquitectura Medallion
-
+```
 cafe_sales_db
 │
 ├── stg     ← datos crudos (sucios, tal cual)
 ├── bronze  ← copia con auditoría
 ├── silver  ← datos limpios y validados ← foco de la serie
 └── gold    ← modelo dimensional y análisis
-
+```
 ---
 
 ## 📊 Sobre el dataset
@@ -49,7 +49,7 @@ Estos problemas se diagnosticarán y limpiarán en las fases siguientes.
 ---
 
 ## 🧱 Estructura del proyecto
-
+```
 CafeSales_Database_Infrastructure/
 │
 ├── asset/
@@ -67,7 +67,7 @@ CafeSales_Database_Infrastructure/
 │
 ├── .gitignore
 └── README.md
-
+```
 ---
 
 ## 🚀 Cómo usar
